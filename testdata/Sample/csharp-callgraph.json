@@ -1,0 +1,7 @@
+{
+  "messaging": {
+    "publish": [{ "method": "Sample.Messaging.IMessageSender.SendMessageAsync", "queueArg": 0, "messageArg": 1 }],
+    "handle": [{ "interface": "Sample.Messaging.IMessageHandler`1", "messageTypeArg": 0 }],
+    "trigger": [{ "attribute": "Sample.Messaging.QueueTrigger", "queueArg": 0 }]
+  }
+}

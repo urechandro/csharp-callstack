@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>CSharpCallgraph</RootNamespace>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>csharp-callgraph</ToolCommandName>
+    <PackageId>csharp-callgraph</PackageId>
+    <Version>0.1.0</Version>
+    <Description>Extracts C# symbols and call-graph edges as JSON for Scout.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.12.0" />
+    <PackageReference Include="Microsoft.CodeAnalysis.Workspaces.MSBuild" Version="5.12.0" />
+  </ItemGroup>
+
+</Project>

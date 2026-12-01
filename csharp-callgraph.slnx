@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CSharpCallgraph/CSharpCallgraph.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CSharpCallgraph.Tests/CSharpCallgraph.Tests.csproj" />
+  </Folder>
+</Solution>
